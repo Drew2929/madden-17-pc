@@ -1,0 +1,6 @@
+__pycache__/
+*.ast
+*.csv
+*.png
+*.wav
+*.mp3

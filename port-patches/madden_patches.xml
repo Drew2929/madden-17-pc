@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <TitleID>
+    <ID>CUSA02095</ID>
+  </TitleID>
+  <Metadata Title="Madden NFL 17" Name="Diag - force database manager init" Note="0xfc96b0 (settings flag +0x2c == 0 getter) always true: the DB manager at 0x17cfd0 is created even when the flag is set. Diagnostic for the null DB manager crash at 0xfb7081." Author="madden17-pc" PatchVer="1.0" AppVer="01.00" AppElf="eboot.bin" isEnabled="true">
+    <PatchList>
+      <Line Type="bytes" Address="0x013C96B0" Value="B001C3" />
+    </PatchList>
+  </Metadata>
+</Patch>
